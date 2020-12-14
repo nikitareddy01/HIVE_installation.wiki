@@ -5,7 +5,7 @@ Welcome to the HIVE_installation wiki!
 2.Installing Hadoop- you must have a Hadoop Cluster installed and running<br />
 3.Apache Derby-Apache Hive requires a relational database to create its Metastore<br />
 
-**step 1: Downloading Apache Hive binaries **<br />
+**step 1: Downloading Apache Hive binaries**<br />
 **step 2:Open command prompt, go to the folder where you have download Hive and run the following command:**<br />
 $ tar -xvf apache-hive-3.1.1-bin.tar.gz<br />
 
