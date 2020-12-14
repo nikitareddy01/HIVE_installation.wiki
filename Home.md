@@ -11,6 +11,7 @@ $ tar -xvf apache-hive-3.1.1-bin.tar.gz<br />
 
 **step 3:setting environment variables**<br />
 Add Hive path to the environment variable. Open the environment variable window by searching it in the start menu. Next, refer to the following pictures to add path:<br />
+![img_1](https://user-images.githubusercontent.com/43108647/102071092-0516ed00-3e26-11eb-87cb-6a521f3c245a.PNG)
 
 **step 4:Configuring Hive**<br />
 Go to the hive folder and open the conf folder in it. Now copy the file hive-default.xml.template and paste it and rename the new file to hive-site.xml<br />
