@@ -1,7 +1,7 @@
 Welcome to the HIVE_installation wiki!
 ## prerequsites:
 
-1.7zip-in order to extract tar.gz 
+1.7zip-in order to extract tar.gz <br />
 2.Installing Hadoop- you must have a Hadoop Cluster installed and running
 3.Apache Derby-Apache Hive requires a relational database to create its Metastore
 
