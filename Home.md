@@ -19,7 +19,7 @@ Add Hive path to the environment variable. Open the environment variable window 
 Go to the hive folder and open the conf folder in it. Now copy the file hive-default.xml.template and paste it and rename the new file to hive-site.xml<br />
 
 Open the hive-site.xml file and find the property<br />
-
+![img_5](https://user-images.githubusercontent.com/43108647/102071579-aef67980-3e26-11eb-90c5-e1d05a529d64.PNG)
 Replace to your IP address.<br />
 
 Done. Hive is installed. To verify the installation, open the command prompt and run the following:<br />
